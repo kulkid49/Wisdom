@@ -128,10 +128,9 @@ function LandingPage() {
 
       <section className="hero-panel">
         <p className="hero-kicker">Wisdom</p>
-        <h1>Timeless wisdom, one tap away</h1>
+        <h1>Timeless Truths. Everyday Guidance.</h1>
         <p className="hero-copy">
-          Explore reflective quotes, stories, facts, and guidance drawn from the Quran,
-          Bible, and Bhagavad Gita.
+          Discover inspiring quotes, meaningful stories, timeless facts, and practical life lessons inspired by the Bhagavad Gita, the Bible, and the Quran.
         </p>
       </section>
 
